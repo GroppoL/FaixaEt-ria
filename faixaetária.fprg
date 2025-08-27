@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="maioridade"/>
+        <attribute name="authors" value="livia.groppo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-27 04:40:19 "/>
+        <attribute name="created" value="bGl2aWEuZ3JvcHBvO1NBTjA2NzQzOTRXMTEtMTsyMDI1LTA4LTI3OyIwMjoxNzo0MyAiOzMzMTQ="/>
+        <attribute name="edited" value="bGl2aWEuZ3JvcHBvO1NBTjA2NzQzOTRXMTEtMTsyMDI1LTA4LTI3OyIwNDo0MDoxOSAiOzU7MzQyNw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Nome" type="String" array="False" size=""/>
+            <declare name="Idade" type="Integer" array="False" size=""/>
+            <output expression="&quot;Insira o nome &quot;" newline="True"/>
+            <input variable="Nome"/>
+            <output expression="&quot;Entre com a idade &quot;" newline="True"/>
+            <input variable="Idade"/>
+            <if expression="Idade &gt;= 60">
+                <then>
+                    <output expression="&quot;Nome: &quot; &amp; Nome &amp; &quot;, &quot; &amp; Idade &amp; &quot;. Acesso Permitido. Bem vindo, &quot; &amp; Nome &amp; &quot;, voc&#234; &#233; da Melhor idade.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="Idade &gt;= 26">
+                        <then>
+                            <output expression="&quot;Nome: &quot; &amp; Nome &amp; &quot;, &quot; &amp; Idade &amp; &quot;. Acesso Permitido. Bem vindo, &quot; &amp; Nome &amp; &quot;, voc&#234; &#233; adulto.&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="Idade &gt;= 18">
+                                <then>
+                                    <output expression="&quot;Nome: &quot; &amp; Nome &amp; &quot;, &quot; &amp; Idade &amp; &quot;. Acesso Permitido. Bem vindo, &quot; &amp; Nome &amp; &quot;, voc&#234; &#233; Jovem.&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="Idade &lt;=17">
+                                        <then>
+                                            <output expression="&quot;Nome: &quot; &amp; Nome &amp; &quot;, &quot; &amp; Idade &amp; &quot;. Acesso Negado. Apenas maior de 18 pode ingressar! &quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <if expression="Idade &gt;= 12">
+                                                <then/>
+                                                <else/>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
